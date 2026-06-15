@@ -1,0 +1,20 @@
+.sidebar {
+  position: relative;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar button {
+  position: relative;
+}
+
+.sidebar .group {
+  position: relative;
+}
